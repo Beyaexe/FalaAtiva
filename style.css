@@ -78,7 +78,8 @@ body, html {
 
 /* Body */
 body.page-login,
-body.page-cadastro {
+body.page-cadastro, 
+body.page-home {
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -150,29 +151,134 @@ body.page-cadastro {
 
 /* Navbar */
 body.page-login .navbar,
-body.page-cadastro .navbar {
+body.page-cadastro .navbar, 
+body.page-home .navbar{
     background-color: #fff !important;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
 body.page-login .navbar-brand,
-body.page-cadastro .navbar-brand {
+body.page-cadastro .navbar-brand, 
+body.page-home .navbar-brand{
     color: #030303 !important;
+}
+
+body.page-home a{
+    text-decoration: none !important;
+    color: #fff !important;
 }
 
 /* SideMenu links */
 body.page-login #sideMenu a,
-body.page-cadastro #sideMenu a {
+body.page-cadastro #sideMenu a,
+body.page-home #sideMenu a
+{
     color: #ffffff !important;
 }
 
 /* Navbar toggle */
 body.page-login .navbar-toggler,
-body.page-cadastro .navbar-toggler {
+body.page-cadastro .navbar-toggler,
+body.page-home .navbar-toggler
+{
     background-color: rgba(0,0,0,0.1);
 }
 
 body.page-login .navbar-toggler-icon,
-body.page-cadastro .navbar-toggler-icon {
+body.page-cadastro .navbar-toggler-icon,
+body.page-home .navbar-toggler-icon
+{
     background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0,0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
 }
+
+body.page-denuncia {
+      background-color: #000;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+body.page-denuncia .form-control, body.page-denuncia .form-check-label {
+      background-color: #1a1a1a;
+      border: none;
+      color: #fff;
+    }
+
+    body.page-denuncia .form-control::placeholder {
+      color: #888;
+    }
+
+    body.page-denuncia .btn-enviar {
+      background-color: #333;
+      color: #fff;
+      border: none;
+      transition: 0.3s;
+    }
+
+    body.page-denuncia .btn-enviar:hover {
+      background-color: #555;
+    }
+
+    body.page-denuncia .back-button {
+      color: #fff;
+      font-size: 1.4rem;
+    }
+
+    body.page-denuncia .info-text {
+      font-size: 0.85rem;
+      color: #aaa;
+    }    
+
+    body.page-denuncia .navbar{
+    background-color: #fff !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    body.page-denuncia .navbar-brand{
+        color: #030303 !important;
+    }
+
+    body.page-denuncia .navbar-toggler
+    {
+        background-color: rgba(0, 0, 0, 0.826);
+    }
+
+   
+ body.page-acompanhar {
+      background-color: #000;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .back-button {
+      color: #fff;
+      font-size: 1.4rem;
+    }
+
+    .status-card {
+      background-color: #1a1a1a;
+      border: none;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .status-info {
+      text-align: left;
+    }
+
+    .status-info h5 {
+      margin: 0;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .status-info small {
+      color: #aaa;
+    }
+
+    .status-card i {
+      color: #fff;
+      font-size: 1.2rem;
+    }   
