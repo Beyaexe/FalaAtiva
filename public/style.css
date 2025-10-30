@@ -1,0 +1,284 @@
+
+body, html {
+      height: 100%;
+      width: 100%;
+      margin: 0;
+    }
+
+.hero {
+    background: url('../public/img/background.png') no-repeat center center/cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(0,0,0,0.7);
+    background-blend-mode: darken;
+    }
+.btn-custom {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+    .btn-custom:hover {
+    background-color: #333;
+}
+
+/* Side Menu */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -60%;
+  height: 100vh;
+  width: 60%;
+  background: rgba(0, 0, 0, 0.9);
+  transition: right 0.4s ease;
+  z-index: 999;
+}
+
+.side-menu.active {
+  right: 0;
+}
+
+
+.side-menu.active {
+  right: 0;
+}
+
+/* Botão hambúrguer */
+.navbar-toggler {
+  background-color: rgba(255,255,255,0.2);
+}
+
+/* Links */
+.side-menu a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+.side-menu a:hover {
+  color: #ffd700;
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 998;
+  display: none;
+}
+.menu-overlay.active {
+  display: block;
+}
+
+
+/* Body */
+body.page-login,
+body.page-cadastro, 
+body.page-home {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background-color: #fff; /* fundo branco */
+}
+
+/* Formulário */
+.form-container {
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+  background-color: #fff;
+  margin-top: 10vh; /* afasta só o formulário do topo */
+}
+
+
+.form-container h2 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.form-container p {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.form-container .form-control {
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1rem;
+}
+
+.form-container .btn-custom {
+  background-color: #000;
+  color: #fff;
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.form-container .btn-custom:hover {
+  background-color: #333;
+}
+
+/* Links de cadastro/login */
+.login-link, .register-link {
+  margin-top: 1rem;
+  display: block;
+  font-size: 0.9rem;
+}
+
+.login-link a,
+.register-link a {
+  text-decoration: none;
+  color: #0d6efd;
+}
+
+.login-link a:hover,
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+body.page-login .navbar,
+body.page-cadastro .navbar, 
+body.page-home .navbar{
+    background-color: #fff !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+body.page-login .navbar-brand,
+body.page-cadastro .navbar-brand, 
+body.page-home .navbar-brand{
+    color: #030303 !important;
+}
+
+body.page-home a{
+    text-decoration: none !important;
+    color: #fff !important;
+}
+
+/* SideMenu links */
+body.page-login #sideMenu a,
+body.page-cadastro #sideMenu a,
+body.page-home #sideMenu a
+{
+    color: #ffffff !important;
+}
+
+/* Navbar toggle */
+body.page-login .navbar-toggler,
+body.page-cadastro .navbar-toggler,
+body.page-home .navbar-toggler
+{
+    background-color: rgba(0,0,0,0.1);
+}
+
+body.page-login .navbar-toggler-icon,
+body.page-cadastro .navbar-toggler-icon,
+body.page-home .navbar-toggler-icon
+{
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0,0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+body.page-denuncia {
+      background-color: #000;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+body.page-denuncia .form-control, body.page-denuncia .form-check-label {
+      background-color: #1a1a1a;
+      border: none;
+      color: #fff;
+    }
+
+    body.page-denuncia .form-control::placeholder {
+      color: #888;
+    }
+
+    body.page-denuncia .btn-enviar {
+      background-color: #333;
+      color: #fff;
+      border: none;
+      transition: 0.3s;
+    }
+
+    body.page-denuncia .btn-enviar:hover {
+      background-color: #555;
+    }
+
+    body.page-denuncia .back-button {
+      color: #fff;
+      font-size: 1.4rem;
+    }
+
+    body.page-denuncia .info-text {
+      font-size: 0.85rem;
+      color: #aaa;
+    }    
+
+    body.page-denuncia .navbar{
+    background-color: #fff !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    body.page-denuncia .navbar-brand{
+        color: #030303 !important;
+    }
+
+    body.page-denuncia .navbar-toggler
+    {
+        background-color: rgba(0, 0, 0, 0.826);
+    }
+
+   
+ body.page-acompanhar {
+      background-color: #000;
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    .back-button {
+      color: #fff;
+      font-size: 1.4rem;
+    }
+
+    .status-card {
+      background-color: #1a1a1a;
+      border: none;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .status-info {
+      text-align: left;
+    }
+
+    .status-info h5 {
+      margin: 0;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .status-info small {
+      color: #aaa;
+    }
+
+    .status-card i {
+      color: #fff;
+      font-size: 1.2rem;
+    }   
