@@ -15,7 +15,7 @@ async function carregarUsuario() {
 carregarUsuario();
 
 
-// home.js
+//logout
 const logoutBtn = document.querySelector('#sideMenu a.btn'); // seleciona o botão "Sair"
 
 logoutBtn.addEventListener('click', async (e) => {
